@@ -1,0 +1,46 @@
+🌿 WeedWatch - AI Weed Detector Setup & Usage Guide
+
+PREREQUISITES:
+1. Python 3.6 or higher installed
+2. Install required dependencies:
+   pip install -r requirements.txt
+
+SETUP:
+1. Ensure the trained model file exists at: models/trained-model.h5
+2. For training data, create the following directory structure:
+   Dataset/
+   ├── train/
+   │   ├── weed/        (images of weeds)
+   │   └── non_weed/    (images of non-weeds)
+   └── train_images/    (unlabeled images for manual labeling)
+
+RUNNING THE APPLICATION:
+
+Option 1 - GUI Application (Recommended):
+1. Navigate to CLI app directory: cd "CLI app"
+2. Run the GUI: python GuiApp.py
+3. Use the interface to:
+   - Upload images (JPG, PNG, JPEG)
+   - Upload videos (MP4, AVI)
+   - Get AI predictions with confidence scores
+
+Option 2 - Command Line:
+1. Navigate to CLI app directory: cd "CLI app"
+2. Run: python app.py path/to/your/image.jpg
+
+Option 3 - Batch Processing:
+1. Navigate to CLI app directory: cd "CLI app"
+2. Update image_directory path in batch_inference.py
+3. Run: python batch_inference.py
+
+FEATURES:
+- Real-time weed detection in images
+- Video processing with detection overlay
+- Confidence scores and detailed results
+- Batch processing capabilities
+- Modern, user-friendly interface
+
+TROUBLESHOOTING:
+- If model fails to load, check that trained-model.h5 exists in models/
+- For video processing, ensure OpenCV is properly installed
+- Check that all dependencies are installed: pip install -r requirements.txt

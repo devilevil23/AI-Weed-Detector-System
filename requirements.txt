@@ -1,0 +1,8 @@
+# Python >= 3.6
+numpy
+pandas
+scikit-learn
+opencv-python
+tensorflow>=2.0
+ttkbootstrap
+Pillow
